@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarah Ajagogo — Frontend Developer &amp; Digital Creator</title>
+  <meta name="description" content="Portfolio of Sarah Ajagogo: Frontend Developer, Digital Creator, and Tech Enthusiast. Build, Create, Innovate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Sarah Ajagogo Home">
+        <span class="logo-frame">
+          <img src="assets/sa-logo.png.jpeg" alt="SA Monogram Logo" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <strong>Sarah Ajagogo</strong>
+          <small>Build · Create · Innovate</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a href="#about">Profile</a>
+        <a href="#stack">Expertise</a>
+        <a href="#projects">Work</a>
+        <a href="#contact" class="btn btn-gold btn-sm">Commission</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            Available for select projects &amp; launches
+          </div>
+          <h1>
+            Editorial precision,
+            <span class="text-gold">engineered for the web.</span>
+          </h1>
+          <p class="lead">
+            I’m <strong>Sarah Ajagogo</strong> — Frontend Developer, Digital Creator, and Tech Enthusiast.
+            I craft refined, high-performing digital experiences that turn ideas into unforgettable brands.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-gold">View Selected Work</a>
+            <a href="#contact" class="btn btn-outline">Start a Conversation</a>
+          </div>
+          <p class="mantra">Build · Create · Innovate</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-halo">
+            <div class="portrait-ring">
+              <img src="assets/portrait.jpg.jpeg" alt="Portrait of Sarah Ajagogo" class="portrait-img" />
+            </div>
+          </div>
+          <div class="floating-badge">
+            <img src="assets/sa-logo.png.jpeg" alt="" aria-hidden="true" />
+            <div>
+              <strong>SA &lt;/&gt;</strong>
+              <span>Frontend Architecture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Profile</p>
+          <h2>Where luxury aesthetics meet clean, scalable code.</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            Specializing in semantic HTML5, modern CSS architecture, JavaScript, and React,
+            I build responsive interfaces that feel effortless, fast, and unmistakably premium on every screen.
+          </p>
+          <div class="metrics">
+            <div class="metric">
+              <strong>03</strong>
+              <span>Core Pillars: Build, Create, Innovate</span>
+            </div>
+            <div class="metric">
+              <strong>100%</strong>
+              <span>Responsive &amp; Accessible Craft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Core Stack</p>
+          <h2>Technologies I ship with</h2>
+        </div>
+        <div class="stack-grid" id="stack-grid"></div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Featured builds &amp; digital craft</h2>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Inquiries</p>
+          <h2>Let’s create something iconic.</h2>
+          <p>
+            Have a flagship website, brand portfolio, or web app in mind?
+            Share your vision below and I’ll respond with next steps.
+          </p>
+
+
+<div class="social-links">
+            <a href="mailto:ladyluckminieatery@gmail.com" class="social-link">
+              Email
+            </a>
+            <a href="https://github.com/ladyluckminieatery-beep" target="_blank" rel="noopener noreferrer" class="social-link">
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/sarah-ajagogo-2098863a5" target="_blank" rel="noopener noreferrer" class="social-link">
+              LinkedIn
+            </a>
+          </div>
+
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" required placeholder="Adaeze Okafor" />
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" required placeholder="adaeze@example.com" />
+          </div>
+          <div class="field">
+            <label for="scope">Project Scope</label>
+            <select id="scope" name="scope">
+              <option value="Frontend Engineering">Frontend Engineering</option>
+              <option value="Design System & UI">Design System &amp; UI</option>
+              <option value="Interactive Web App">Interactive Web App</option>
+              <option value="Collaboration">Collaboration</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Project Brief</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Share your timeline, goals, and inspiration..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold" id="submit-btn">Send Inquiry</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/sa-logo.png.jpeg" alt="SA Logo" class="brand-logo small" />
+        <span>Sarah Ajagogo · Build · Create · Innovate</span>
+      </div>
+      
+<div class="footer-links">
+        <a href="mailto:ladyluckminieatery@gmail.com">Email</a>
+        <a href="https://github.com/ladyluckminieatery-beep" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/sarah-ajagogo-2098863a5" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <p>© <span id="year"></span> Sarah Ajagogo. All rights reserved.</p>
+
+    </div>
+  </footer>
+
+
+<!-- Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+      <p class="eyebrow" id="modal-role">Case Study</p>
+      <h3 id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <div class="modal-details">
+        <div>
+          <strong>Challenge</strong>
+          <p id="modal-challenge"></p>
+        </div>
+        <div>
+          <strong>Outcome</strong>
+          <p id="modal-outcome"></p>
+        </div>
+      </div>
+
+      <div class="tags" id="modal-tags"></div>
+
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-gold btn-sm" id="modal-inquire">Request Similar Build</a>
+        <button type="button" class="btn btn-outline btn-sm" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
