@@ -1,241 +1,357 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sarah Ajagogo — Frontend Developer &amp; Digital Creator</title>
-
+  <title>Sarah Ajagogo — Software Engineer</title>
+  <meta
+    name="description"
+    content="I build web applications and full-stack websites across industries—from interactive tools and inquiry portals to commerce and business sites—designed to solve real workflows and turn visitors into customers."
+  />
   <link rel="icon" type="image/jpeg" href="/assets/sa-logo.png.jpeg" />
-
-  <meta name="description" content="Portfolio of Sarah Ajagogo: Frontend Developer, Digital Creator, and Tech Enthusiast. Build, Create, Innovate." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <div class="ambient-glow glow-1" aria-hidden="true"></div>
-  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true"></div>
 
-  <header class="site-header" id="top">
-    <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Sarah Ajagogo Home">
-        <span class="logo-frame">
-          <img src="assets/sa-logo.png.jpeg" alt="SA Monogram Logo" class="brand-logo" />
-        </span>
-        <span class="brand-text">
-          <strong>Sarah Ajagogo</strong>
-          <small>Build · Create · Innovate</small>
-        </span>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Sarah Ajagogo Home">
+        <img
+          src="/assets/sa-logo.png.jpeg"
+          alt="SA monogram logo"
+          class="brand-logo"
+        />
+        <span class="brand-text">Sarah Ajagogo</span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
-        <a href="#about">Profile</a>
-        <a href="#stack">Expertise</a>
-        <a href="#projects">Work</a>
-        <a href="#contact" class="btn btn-gold btn-sm">Commission</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <!-- Hero -->
-    <section class="hero">
+    <section class="hero section">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="status-pill">
-            <span class="pulse-dot"></span>
-            Available for select projects &amp; launches
-          </div>
-          <h1>
-            Editorial precision,
-            <span class="text-gold">engineered for the web.</span>
-          </h1>
+        <div class="hero-copy glass-panel">
+          <p class="eyebrow">Software Engineer · Full-Stack Web &amp; Apps</p>
+          <h1>Sarah Ajagogo</h1>
           <p class="lead">
-            I’m <strong>Sarah Ajagogo</strong> — Frontend Developer, Digital Creator, and Tech Enthusiast.
-            I craft refined, high-performing digital experiences that turn ideas into unforgettable brands.
+            I build web applications and full-stack websites across industries—from
+            interactive tools and inquiry portals to commerce and business sites—designed
+            to solve real workflows and turn visitors into customers.
           </p>
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-gold">View Selected Work</a>
-            <a href="#contact" class="btn btn-outline">Start a Conversation</a>
+            <a href="#work" class="btn btn-gold">View Selected Work</a>
+            <a href="#contact" class="btn btn-ghost">Start a Project</a>
           </div>
-          <p class="mantra">Build · Create · Innovate</p>
+          <ul class="hero-metrics" aria-label="Core engineering highlights">
+            <li>
+              <strong>Node &amp; Web</strong>
+              <span>APIs, SSR/EJS, UI</span>
+            </li>
+            <li>
+              <strong>Hardened</strong>
+              <span>Helmet &amp; rate limits</span>
+            </li>
+            <li>
+              <strong>Shipped Live</strong>
+              <span>Automated deploys</span>
+            </li>
+          </ul>
         </div>
 
-        <div class="hero-visual">
-          <div class="portrait-halo">
-            <div class="portrait-ring">
-              <img src="assets/portrait.jpg.jpeg" alt="Portrait of Sarah Ajagogo" class="portrait-img" />
-            </div>
+        <aside class="hero-card glass-panel" aria-label="Profile summary">
+          <div class="portrait-frame">
+            <img
+              src="/assets/portrait.jpg"
+              alt="Portrait of Sarah Ajagogo"
+              onerror="this.style.display='none'"
+            />
           </div>
-          <div class="floating-badge">
-            <img src="assets/sa-logo.png.jpeg" alt="" aria-hidden="true" />
-            <div>
-              <strong>SA &lt;/&gt;</strong>
-              <span>Frontend Architecture</span>
-            </div>
+          <div class="card-meta">
+            <span class="status-dot">Available for select roles &amp; builds</span>
+            <p class="card-note">
+              Focused on reliable architecture, clean interfaces, and measurable
+              user flows.
+            </p>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
-    <!-- Profile -->
-    <section class="section" id="about">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">Profile</p>
-          <h2>Where luxury aesthetics meet clean, scalable code.</h2>
-        </div>
-        <div class="about-body">
-          <p>
-            Specializing in semantic HTML5, modern CSS architecture, JavaScript, and React,
-            I build responsive interfaces that feel effortless, fast, and unmistakably premium on every screen.
-          </p>
-          <div class="metrics">
-            <div class="metric">
-              <strong>03</strong>
-              <span>Core Pillars: Build, Create, Innovate</span>
-            </div>
-            <div class="metric">
-              <strong>100%</strong>
-              <span>Responsive &amp; Accessible Craft</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Expertise -->
-    <section class="section section-alt" id="stack">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Core Stack</p>
-          <h2>Technologies I ship with</h2>
-        </div>
-        <div class="stack-grid" id="stack-grid"></div>
-      </div>
-    </section>
-
-    <!-- Work -->
-    <section class="section" id="projects">
+    <!-- Selected Work -->
+    <section id="work" class="section">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Selected Work</p>
-          <h2>Featured builds &amp; digital craft</h2>
+          <h2>Applications &amp; Platforms Built to Perform</h2>
+          <p class="section-sub">
+            Highlighting completed, shippable builds—keeping unfinished school
+            experiments out of the main showcase.
+          </p>
         </div>
-        <div class="projects-grid" id="projects-grid"></div>
+
+        <div class="work-grid">
+          <article class="work-card glass-panel">
+            <div class="work-top">
+              <span class="tag">Commerce &amp; Ordering</span>
+              <span class="stack">Web App · Responsive UI</span>
+            </div>
+            <h3>Eatery Web Experience</h3>
+            <p class="outcome">
+              <strong>Outcome:</strong> Gives customers fast mobile menu browsing,
+              clear ordering/inquiry paths, and structured updates without layout
+              breakage.
+            </p>
+            <p class="desc">
+              Designed for hospitality and food operators who need fewer manual
+              DMs and a dependable storefront flow.
+            </p>
+            <div class="card-links">
+              <button
+                type="button"
+                class="text-btn"
+                data-project="eatery"
+              >
+                Case Details
+              </button>
+              <a href="#contact">Request Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="work-card glass-panel">
+            <div class="work-top">
+              <span class="tag">Enterprise / NDA</span>
+              <span class="stack">Multi-Section Web</span>
+            </div>
+            <h3>Confidential Corporate Group Website</h3>
+            <p class="outcome">
+              <strong>Outcome:</strong> Consolidated multi-division messaging and
+              direct lead capture into a responsive corporate presence (client
+              name withheld).
+            </p>
+            <p class="desc">
+              Engineered for clarity, fast load behavior, and consistent
+              presentation across desktop and mobile viewports.
+            </p>
+            <div class="card-links">
+              <button
+                type="button"
+                class="text-btn"
+                data-project="corporate"
+              >
+                Case Details
+              </button>
+              <a href="#contact">Discuss Architecture</a>
+            </div>
+          </article>
+
+          <article class="work-card glass-panel">
+            <div class="work-top">
+              <span class="tag">Full-Stack</span>
+              <span class="stack">Node.js · Express · EJS</span>
+            </div>
+            <h3>Sarah Ajagogo Portfolio Platform</h3>
+            <p class="outcome">
+              <strong>Outcome:</strong> End-to-end portfolio with inquiry
+              persistence, Helmet security headers, rate limiting, and Git-triggered
+              Render deploys.
+            </p>
+            <p class="desc">
+              Serves as both an editorial showcase and a working backend
+              reference for client intake workflows.
+            </p>
+            <div class="card-links">
+              <button
+                type="button"
+                class="text-btn"
+                data-project="portfolio"
+              >
+                Case Details
+              </button>
+              <a
+                href="https://github.com/ladyluckminieatery-beep/sarah-ajagogo-portfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Capabilities</p>
+          <h2>What I Build &amp; What It Solves</h2>
+        </div>
+
+        <div class="cap-grid">
+          <div class="cap-card glass-panel">
+            <h3>Web Applications &amp; Tools</h3>
+            <p>
+              Interactive workflows, calculators, trackers, and internal utilities
+              that replace spreadsheets and repetitive manual steps.
+            </p>
+          </div>
+          <div class="cap-card glass-panel">
+            <h3>Lead &amp; Inquiry Portals</h3>
+            <p>
+              Structured intake experiences with validation, abuse protection, and
+              storage hooks so qualified leads do not slip through.
+            </p>
+          </div>
+          <div class="cap-card glass-panel">
+            <h3>Full-Stack Business &amp; Commerce Sites</h3>
+            <p>
+              Accessible, fast websites tailored for service firms, storefronts,
+              and multi-page brands ready for real traffic.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach & Experience -->
+    <section id="approach" class="section">
+      <div class="container approach-grid">
+        <div class="glass-panel">
+          <p class="eyebrow">Experience</p>
+          <h2>Independent &amp; Client Engineering</h2>
+          <ul class="clean-list">
+            <li>
+              <strong>Independent Software Engineer:</strong> Scoped, built, and
+              shipped custom web experiences—including the eatery platform,
+              full-stack portfolio backend, and CI/CD deployment workflows.
+            </li>
+            <li>
+              <strong>Client Web Delivery (Confidential):</strong> Delivered
+              responsive corporate group web presence under confidentiality
+              constraints.
+            </li>
+          </ul>
+        </div>
+
+        <div class="glass-panel">
+          <p class="eyebrow">Proof &amp; Standards</p>
+          <h2>How I Work</h2>
+          <p class="muted">
+            Rather than publishing unverified quotes, I anchor credibility in
+            verifiable engineering standards:
+          </p>
+          <ul class="clean-list">
+            <li>Clear scope, realistic milestones, and direct communication.</li>
+            <li>Security-conscious defaults (Helmet, rate limiting, clean inputs).</li>
+            <li>Live previews and repeatable Git-based releases.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section class="section section-alt" id="contact">
+    <section id="contact" class="section">
       <div class="container contact-grid">
-        <div class="contact-info">
-          <p class="eyebrow">Inquiries</p>
-          <h2>Let’s create something iconic.</h2>
-          <p>
-            Have a flagship website, brand portfolio, or web app in mind?
-            Share your vision below and I’ll respond with next steps.
+        <div class="glass-panel">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s Build Something Useful</h2>
+          <p class="lead-sm">
+            Share your timeline, product goals, or engineering role details.
           </p>
 
-
-<div class="social-links">
-            <a href="mailto:ladyluckminieatery@gmail.com" class="social-link">
-              Email
+          <div class="direct-links">
+            <a href="mailto:sarah.ajagogo.dev@gmail.com">
+              sarah.ajagogo.dev@gmail.com
             </a>
-            <a href="https://github.com/ladyluckminieatery-beep" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a
+              href="https://github.com/ladyluckminieatery-beep"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               GitHub
             </a>
-            <a href="https://www.linkedin.com/in/sarah-ajagogo-2098863a5" target="_blank" rel="noopener noreferrer" class="social-link">
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               LinkedIn
             </a>
           </div>
-
         </div>
 
-        <form class="contact-form" id="contact-form" novalidate>
-          <div class="field">
-            <label for="name">Your Name</label>
-            <input id="name" name="name" type="text" required placeholder="Adaeze Okafor" />
-          </div>
-          <div class="field">
-            <label for="email">Email Address</label>
-            <input id="email" name="email" type="email" required placeholder="adaeze@example.com" />
-          </div>
-          <div class="field">
-            <label for="scope">Project Scope</label>
-            <select id="scope" name="scope">
-              <option value="Frontend Engineering">Frontend Engineering</option>
-              <option value="Design System & UI">Design System &amp; UI</option>
-              <option value="Interactive Web App">Interactive Web App</option>
-              <option value="Collaboration">Collaboration</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="message">Project Brief</label>
-            <textarea id="message" name="message" rows="4" required placeholder="Share your timeline, goals, and inspiration..."></textarea>
-          </div>
-          <button type="submit" class="btn btn-gold" id="submit-btn">Send Inquiry</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <form id="inquiry-form" class="glass-panel inquiry-form" novalidate>
+          <label>
+            <span>Your Name</span>
+            <input type="text" name="name" required placeholder="Ada Lovelace" />
+          </label>
+          <label>
+            <span>Email Address</span>
+            <input type="email" name="email" required placeholder="you@company.com" />
+          </label>
+          <label>
+            <span>Project or Role Summary</span>
+            <textarea
+              name="message"
+              rows="4"
+              required
+              placeholder="Tell me what you need to build, launch, or improve..."
+            ></textarea>
+          </label>
+          <button type="submit" class="btn btn-gold">Send Inquiry</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/sa-logo.png.jpeg" alt="SA Logo" class="brand-logo small" />
-        <span>Sarah Ajagogo · Build · Create · Innovate</span>
+    <div class="container footer-wrap">
+      <span>© <span id="year"></span> Sarah Ajagogo. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="mailto:sarah.ajagogo.dev@gmail.com">Email</a>
+        <a
+          href="https://github.com/ladyluckminieatery-beep/sarah-ajagogo-portfolio"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+        <a href="#top">Back to top</a>
       </div>
-      
-<div class="footer-links">
-        <a href="mailto:ladyluckminieatery@gmail.com">Email</a>
-        <a href="https://github.com/ladyluckminieatery-beep" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/sarah-ajagogo-2098863a5" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </div>
-      <p>© <span id="year"></span> Sarah Ajagogo. All rights reserved.</p>
-
     </div>
   </footer>
 
-
-<!-- Case Study Modal -->
-  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">×</button>
-      <p class="eyebrow" id="modal-role">Case Study</p>
-      <h3 id="modal-title"></h3>
-      <p class="modal-summary" id="modal-summary"></p>
-
-      <div class="modal-details">
-        <div>
-          <strong>Challenge</strong>
-          <p id="modal-challenge"></p>
-        </div>
-        <div>
-          <strong>Outcome</strong>
-          <p id="modal-outcome"></p>
-        </div>
+  <!-- Case Study Modal -->
+  <dialog id="case-modal" class="case-modal">
+    <div class="modal-box glass-panel">
+      <div class="modal-head">
+        <h3 id="modal-title">Project Details</h3>
+        <button type="button" id="modal-close" class="icon-btn" aria-label="Close">
+          ×
+        </button>
       </div>
-
-      <div class="tags" id="modal-tags"></div>
-
-      <div class="modal-actions">
-        <a href="#contact" class="btn btn-gold btn-sm" id="modal-inquire">Request Similar Build</a>
-        <button type="button" class="btn btn-outline btn-sm" id="modal-dismiss">Close</button>
-      </div>
+      <p id="modal-outcome" class="outcome"></p>
+      <p id="modal-body" class="desc"></p>
+      <div id="modal-links" class="modal-links"></div>
     </div>
-  </div>
+  </dialog>
 
-
-  <script type="module" src="main.js"></script>
+  <script src="/main.js" defer></script>
 </body>
 </html>
